@@ -1,0 +1,35 @@
+{
+  "config": {
+    "backbone": "resnet50",
+    "cell": "rnn",
+    "embed_size": 512,
+    "hidden_size": 512,
+    "batch_size": 256,
+    "vocab_threshold": 6,
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "seed": 466,
+    "num_workers": 4,
+    "max_length": 30,
+    "freeze_backbone_stats": false,
+    "channels_last": true
+  },
+  "source_url": "https://github.com/Ben74x/Image-Captioning-on-MSCoco-Dataset",
+  "source_commit": "7b6f0f85d03ae0226f3ccc9723fe1179141ece6c",
+  "vocabulary_size": 9438,
+  "training_images": 118287,
+  "training_captions": 591753,
+  "completed_epochs": 1,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.7449962149562914,
+      "perplexity": 15.564555019552024,
+      "caption_count": 591753,
+      "token_count": 7871788,
+      "batch_count": 2348,
+      "seconds": 17238.849457665347
+    }
+  ],
+  "metric_kind": "token-weighted online training loss during the epoch"
+}

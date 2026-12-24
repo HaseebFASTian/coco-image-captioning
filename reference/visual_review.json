@@ -1,0 +1,6 @@
+{
+  "49919": "The baseline identifies the kitchen, but its pizza is not visible. GoogLeNet invents someone holding a banana, while the RNN describes sitting at a table with a pizza cutter; both miss the visible kitchen activity.",
+  "116033": "The baseline recognizes the motorcycle, but the image shows it parked on a muddy track with a surfboard, not being ridden on snow. GoogLeNet mentions surfboard and water elements but invents a person on the board; the RNN substitutes a horse for the vehicle.",
+  "273741": "All three recognize the person, surfboard and waves, but describe riding; the person is standing in the water holding the board. The baseline and RNN captions are identical, while GoogLeNet mainly changes the word order.",
+  "177118": "All three mention a bench; the baseline is repetitive, while GoogLeNet incorrectly places one bench on another. The RNN's description of a bench near a tree is more coherent, although all three omit the visible people."
+}

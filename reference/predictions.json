@@ -1,0 +1,41 @@
+{
+  "seed": 466,
+  "predictions": [
+    {
+      "image_id": 49919,
+      "file_name": "000000049919.jpg",
+      "captions": {
+        "resnet50_lstm": "A woman standing in a kitchen with a pizza .",
+        "googlenet_lstm": "A man is holding a banana in his hand .",
+        "resnet50_rnn": "A woman sitting at a table with a pizza cutter ."
+      }
+    },
+    {
+      "image_id": 116033,
+      "file_name": "000000116033.jpg",
+      "captions": {
+        "resnet50_lstm": "A person riding a motorcycle down a snow covered slope .",
+        "googlenet_lstm": "A person on a surfboard in the water .",
+        "resnet50_rnn": "A man riding a horse on a dirt road ."
+      }
+    },
+    {
+      "image_id": 273741,
+      "file_name": "000000273741.jpg",
+      "captions": {
+        "resnet50_lstm": "A person riding a surfboard on a wave .",
+        "googlenet_lstm": "A person on a surfboard riding a wave .",
+        "resnet50_rnn": "A person riding a surfboard on a wave ."
+      }
+    },
+    {
+      "image_id": 177118,
+      "file_name": "000000177118.jpg",
+      "captions": {
+        "resnet50_lstm": "A bench with a wooden bench and a bench .",
+        "googlenet_lstm": "A bench sitting on a wooden bench in the grass .",
+        "resnet50_rnn": "A wooden bench sitting in a field next to a tree ."
+      }
+    }
+  ]
+}
